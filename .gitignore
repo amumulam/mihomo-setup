@@ -1,0 +1,5 @@
+# 隐藏敏感文件
+subscription.txt
+
+# macOS
+.DS_Store
